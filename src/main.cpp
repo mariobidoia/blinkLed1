@@ -1,5 +1,8 @@
 #include <Arduino.h>
-#define PIN_LED 17
+//Existem duas formas de definir o pino do led, uma é usando define e a outra é usando const int
+// #define PIN_LED 17
+const int PIN_LED = 17; // pino do led
+
 
 void setup() {
   Serial.begin(115200); // velocidade de comunicação
